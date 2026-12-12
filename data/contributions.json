@@ -1,6 +1,6 @@
 {
  "username": "nicohernandez02",
- "fetched_at": "2026-12-11T18:55:38+00:00",
+ "fetched_at": "2026-12-12T17:37:39+00:00",
  "total": 161,
  "best_day": {
   "date": "2026-11-05",
@@ -1871,6 +1871,11 @@
   },
   {
    "date": "2026-12-11",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-12",
    "count": 0,
    "level": 0
   }
